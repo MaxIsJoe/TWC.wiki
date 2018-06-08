@@ -18,3 +18,4 @@
 * Please document and explain your pull requests thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your pull request is about.
 * Do not stage the TWC.dmb and TWC.rsc files in your commits
 * Do not self-merge. The community needs to review your pull request, no matter how trivial. This is to ensure quality.
+* **DO NOT PUSH YOUR CHANGES TO THE MASTER BRANCH UNLESS IT'S A VITAL FEATURE/CHANGE THAT THE MAIN TWC BRANCH NEEDS, PUSH IT TO THE MIJ BRANCH**
